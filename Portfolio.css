@@ -1,0 +1,60 @@
+body {
+    margin: 0;
+    background-color: #f4f4f4;
+    font-family: Sans-Serif;
+}
+
+nav {
+    display: flex;
+    background-color: #333;
+    color: #fff;
+    padding: 20px 50px;
+    justify-content: space-between;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+.hero {
+    height: 80vh;
+    background: linear-gradient(to right, #6a11cb, #2575fc);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+section {
+    padding: 50px;
+}
+
+.skill-box span {
+    background-color: #fff;
+    padding: 10px 20px;
+    margin: 30px;
+    border-radius: 5px;
+    box-shadow: 0 0 5px #ccc;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card {
+    padding: 40px;
+    background: white;
+    text-align: center;
+    border-radius: 5px;
+    box-shadow: 0 0 5px #ccc;
+}
